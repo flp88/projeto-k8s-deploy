@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: mensagens-app
+data:
+  DB_HOST: postgres-service.mensagens-db.svc.cluster.local
+  DB_PORT: "5432"
+  DB_NAME: mensagensdb
+  API_HOST: "0.0.0.0"
+  API_PORT: "5000"
